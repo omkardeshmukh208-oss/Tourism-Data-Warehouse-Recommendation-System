@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="refresh" content="2; url=http://localhost:8501">
+    <title>Tourism Dashboard</title>
+    <style>
+        :root {
+            color-scheme: light;
+            --background: #f8faf7;
+            --surface: #ffffff;
+            --ink: #17212b;
+            --muted: #596774;
+            --border: #d7e2de;
+            --primary: #0f766e;
+            --accent: #e05b39;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: grid;
+            place-items: center;
+            background: var(--background);
+            color: var(--ink);
+            font-family: Arial, sans-serif;
+        }
+
+        main {
+            width: min(680px, calc(100% - 32px));
+            padding: 28px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            box-shadow: 0 14px 40px rgba(15, 118, 110, 0.12);
+        }
+
+        h1 {
+            margin: 0 0 10px;
+            font-size: 1.65rem;
+            line-height: 1.2;
+        }
+
+        p {
+            margin: 0 0 16px;
+            color: var(--muted);
+            line-height: 1.6;
+        }
+
+        a {
+            color: var(--primary);
+            font-weight: 700;
+        }
+
+        code {
+            display: block;
+            margin-top: 10px;
+            padding: 10px 12px;
+            overflow-x: auto;
+            border-left: 4px solid var(--accent);
+            background: #eef5f2;
+            color: var(--ink);
+            border-radius: 6px;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <h1>Open the Streamlit dashboard</h1>
+        <p>
+            This project is a Python Streamlit app, so VS Code Live Server on port 5500
+            cannot run it. Start the dashboard, then open
+            <a href="http://localhost:8501">http://localhost:8501</a>.
+        </p>
+        <code>cd tourism-recommendation-system</code>
+        <code>.\run_dashboard.bat</code>
+    </main>
+</body>
+</html>

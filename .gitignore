@@ -1,0 +1,30 @@
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Model files
+models/saved_models/*.pkl
+models/saved_models/*.csv
+
+# Environment variables
+.env
+.streamlit/secrets.toml
+
+# Log files
+*.log
+
+# IDE settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
