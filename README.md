@@ -252,3 +252,15 @@ Add screenshots of your running dashboard in the `screenshots/` folder:
 - Connect the dashboard directly to MySQL for live reporting.
 - Add content-based recommendation using destination metadata.
 - Deploy the Streamlit app to Streamlit Community Cloud or an internal server.
+
+
+## Project Screenshots
+
+### 1. Main Dashboard
+![Tourism Dashboard](screenshots/dashboard.png)
+
+### 2. Recommendation Engine
+![Recommendation Engine](screenshots/recommendations.png)
+
+### 3. Tourism Analytics
+![Tourism Analytics](screenshots/analytics.png)
