@@ -264,3 +264,11 @@ Add screenshots of your running dashboard in the `screenshots/` folder:
 
 ### 3. Tourism Analytics
 ![Tourism Analytics](screenshots/analytics.png)
+
+## Author
+
+**Omkar Anant Deshmukh**
+
+- GitHub: [omkardeshmukh208-oss](https://github.com/omkardeshmukh208-oss)
+- LinkedIn: [Omkar Deshmukh](https://www.linkedin.com/in/omkar-deshmukh-b4381131b/)
+- Email: omkardeshmukh208@gmail.com
